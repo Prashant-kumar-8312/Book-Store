@@ -1,0 +1,94 @@
+
+
+[
+    {
+    "id":1,
+    "name":"Story Book",
+    "title":"Lorem, iptum dolor sit amot consectetur adipisicing elit",
+    "price":0,
+    "category":"Free",
+    "image": "../public/books.jpg"
+},
+
+{
+    "id":2,
+    "name":"Sports Book",
+    "title":"Lorem, iptum dolor sit amot consectetur adipisicing elit",
+    "price":0,
+    "category":"Sports",
+    "image":  "../public/books.jpg"
+},
+
+
+{
+    "id":3,
+    "name":"Music Books",
+    "title":"Lorem, iptum dolor sit amot consectetur adipisicing elit",
+    "price":0,
+    "category":"Music",
+    "image":  "../public/books.jpg"
+},
+
+
+{
+    "id":4,
+    "name":"Story Book",
+    "title":"Lorem, iptum dolor sit amot consectetur adipisicing elit",
+    "price":0,
+    "category":"Free",
+    "image":  "../public/books.jpg"
+},
+
+{
+    "id":5,
+    "name":"Story Book",
+    "title":"Lorem, iptum dolor sit amot consectetur adipisicing elit",
+    "price":0,
+    "category":"Free",
+    "image":  "../public/books.jpg"
+},
+
+
+{
+    "id":6,
+    "name":"Story Book",
+    "title":"Lorem, iptum dolor sit amot consectetur adipisicing elit",
+    "price":0,
+    "category":"Free",
+    "image":  "../public/books.jpg"
+},
+
+ {
+    "id":7,
+    "name":"Story Book",
+    "title":"Lorem, iptum dolor sit amot consectetur adipisicing elit",
+    "price":0,
+    "category":"Free",
+    "image":  "../public/books.jpg"
+},
+ {
+    "id":8,
+    "name":"Story Book",
+    "title":"Lorem, iptum dolor sit amot consectetur adipisicing elit",
+    "price":0,
+    "category":"Free",
+    "image":  "../public/books.jpg"
+},
+ {
+    "id":9,
+    "name":"Story Book",
+    "title":"Lorem, iptum dolor sit amot consectetur adipisicing elit",
+    "price":0,
+    "category":"Free",
+    "image":  "../public/books.jpg"
+ },
+ {
+    "id":10,
+    "name":"Story Book",
+    "title":"Lorem, iptum dolor sit amot consectetur adipisicing elit",
+    "price":0,
+    "category":"Free",
+    "image":  "../public/books.jpg"
+}
+
+]
